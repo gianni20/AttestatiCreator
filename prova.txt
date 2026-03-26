@@ -1,0 +1,3 @@
+﻿Si attesta che la studentessa/lo studente  {{Nome}} {{Cognome}}
+dell'Istituto {{Scuola}} 
+è stata/o presente in data 25 marzo 2026 all'Open Day del Dipartimento di Matematica e Informatica (DMI).
